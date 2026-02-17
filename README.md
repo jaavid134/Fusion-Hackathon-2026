@@ -1,2 +1,2 @@
 # Fusion-Hackathon-2026
-less than 350 character
+This repository contains our team’s implementation and analysis for the FusionHacks 2026 challenge, focused on designing a quasi-axisymmetric stellarator reactor optimized for neutron production and medical isotope generation (Mo-99). Using the DESC framework, we evaluate plasma equilibria, generate and optimize magnetic coilsets, and assess engineering feasibility through magnetic field accuracy, coil complexity, and cost metrics. The project integrates plasma physics, electromagnetic coil design, and economic modeling to develop a physically viable and financially realistic fusion neutron source.
